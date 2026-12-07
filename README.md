@@ -1,10 +1,6 @@
-- 👋 Hi, I’m @shivangmokariya
-- 👀 I’m interested in Backend...
-- 🌱 I’m currently learning Everthing that can help me. 
-- 💞️ I’m looking to collaborate on mySelf
-- 📫 How to reach me google It
+<picture>
+  <source media="(max-width: 767px)" srcset="./assets/profile-mobile.svg">
+  <img src="./assets/profile.svg" width="100%" alt="Shivang Mokariya (@shivangmokariya), based in Surat, Gujarat. I focus on backend development with JavaScript, TypeScript, Node.js, Express, NestJS, MongoDB, and MySQL. I also work with React, REST, and GraphQL.">
+</picture>
 
-<!---
-shivangmokariya/shivangmokariya is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+[Society Management](https://github.com/shivangmokariya/society-management) · [Email Automation](https://github.com/shivangmokariya/email-automation) · [LinkedIn](https://www.linkedin.com/in/shivang-mokariya)
